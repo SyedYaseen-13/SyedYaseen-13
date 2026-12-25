@@ -1,162 +1,95 @@
-<!-- ═══════════════════════════════════════════════ -->
-<!--                    INFERNO                       -->
-<!-- ═══════════════════════════════════════════════ -->
-
 <div align="center">
+
+<img src="assets/inferno-banner.svg" width="100%" alt="Syed Yaseen - Inferno"/>
 
 <br/>
 
-<sub>✦ &nbsp; THE CREATIVE DEVELOPER &nbsp; ✦</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=FF7137&center=true&vCenter=true&width=600&lines=Creative+Developer+%7C+Designer;Building+with+Logic.+Creating+with+Purpose.;Where+Technology+Meets+Imagination." alt="Typing SVG"/>
 
 <br/><br/>
 
-# SYED YASEEN
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=E58A50&center=true&vCenter=true&width=650&lines=Fueled+by+curiosity.+Driven+by+code.;Engineered+by+logic.+Defined+by+creativity.;Designing+ideas.+Building+experiences.;Where+technology+meets+imagination." alt="Typing introduction"/>
-
-<br/>
-
-**DEVELOPMENT &nbsp; / &nbsp; DESIGN &nbsp; / &nbsp; INNOVATION**
-
-<br/>
-
-<a href="https://linkedin.com/in/syed-yaseen-a63452376">LinkedIn</a>
-&nbsp; ◈ &nbsp;
-<a href="https://github.com/SyedYaseen-13">GitHub</a>
-
-<br/><br/>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-161616?style=for-the-badge&logo=linkedin&logoColor=FF7137)](https://linkedin.com/in/syed-yaseen-a63452376)
+[![GitHub](https://img.shields.io/badge/GITHUB-161616?style=for-the-badge&logo=github&logoColor=FF7137)](https://github.com/YOUR-GITHUB-USERNAME)
 
 </div>
 
 ---
 
-## 01 — THE MINDSET
+## 01 / THE MIND BEHIND THE CODE
 
-I'm a developer and designer fascinated by the possibilities that emerge when technology meets creativity.
+Hey, I'm **Syed Yaseen**.
 
-I enjoy exploring ideas, building digital experiences, solving problems and experimenting with emerging technologies.
+A Computer Science student exploring the intersection of technology, design and artificial intelligence.
 
-My approach is simple:
+I enjoy building digital experiences that don't just work — they communicate, engage and leave an impression.
 
-**Think deeply. Design intentionally. Build intelligently.**
-
-```yaml
-name: Syed Yaseen
-identity: Developer & Designer
-interests:
-  - Artificial Intelligence
-  - Software Development
-  - UI/UX Design
-  - Creative Technology
-  - Problem Solving
-
-philosophy: "Ideas into experiences."
-```
+- Exploring Artificial Intelligence and Machine Learning.
+- Designing intuitive interfaces and meaningful user experiences.
+- Developing creative solutions through code.
+- Constantly experimenting, learning and building.
 
 ---
 
-## 02 — THE TECH ARSENAL
+## 02 / THE TECH STACK
 
-**Languages**
+### Development
 
-`Python` &nbsp; `Java` &nbsp; `JavaScript`
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql" />
+</p>
 
-**Web Development**
+### Design & Tools
 
-`HTML` &nbsp; `CSS` &nbsp; `JavaScript`
-
-**Database**
-
-`MySQL`
-
-**Design**
-
-`Figma` &nbsp; `UI/UX` &nbsp; `Visual Design`
-
-**Tools & Workflow**
-
-`Git` &nbsp; `GitHub` &nbsp; `VS Code`
+<p>
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode" />
+</p>
 
 ---
 
-## 03 — CURRENTLY EXPLORING
+## 03 / BEYOND THE TERMINAL
 
-- Artificial Intelligence and Machine Learning.
-- Creative approaches to software development.
-- Modern UI/UX and frontend experiences.
-- New technologies and emerging ideas.
+<table>
+<tr>
+<td width="50%">
 
----
+### ◈ Development
 
-## 04 — GITHUB INSIGHTS
+Building functional, responsive and interactive digital experiences.
 
-<div align="center">
+</td>
+<td width="50%">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SyedYaseen-13&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E58A50&text_color=E8D8CE&icon_color=BB6038&ring_color=BB6038" alt="GitHub statistics"/>
+### ◈ Design
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedYaseen-13&layout=compact&hide_border=true&bg_color=0D1117&title_color=E58A50&text_color=E8D8CE&langs_count=8" alt="Top languages"/>
+Exploring visual storytelling, interface design and creative direction.
 
-<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SyedYaseen-13&theme=dark&hide_border=true&background=0D1117&ring=BB6038&fire=E58A50&currStreakLabel=E58A50&sideLabels=E8D8CE&dates=999999" alt="GitHub streak"/>
+### ◈ Intelligence
 
-</div>
+Discovering how AI and machine learning can solve real-world problems.
 
----
+</td>
+<td width="50%">
 
-## 05 — CONTRIBUTION ACTIVITY
+### ◈ Innovation
 
-<div align="center">
+Turning curiosity into experiments, concepts and meaningful projects.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SyedYaseen-13&bg_color=0D1117&color=E58A50&line=BB6038&point=E58A50&area=true&area_color=54291E&hide_border=true" alt="Contribution graph"/>
-
-</div>
-
----
-
-## 06 — BEYOND THE CODE
-
-<details>
-<summary><b>What drives me?</b></summary>
-
-I'm driven by curiosity, experimentation and the desire to create things that are both functional and visually meaningful.
-
-</details>
-
-<details>
-<summary><b>My creative perspective</b></summary>
-
-I believe design is not simply how something looks. It's how thoughtfully it works, communicates and makes people feel.
-
-</details>
-
-<details>
-<summary><b>What I'm working towards</b></summary>
-
-Becoming a versatile technologist who can move comfortably between engineering, design and innovation.
-
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
-<div align="center">
+## 04 / CURRENTLY EXPLORING
 
-### LET'S CREATE SOMETHING MEANINGFUL.
-
-<a href="https://linkedin.com/in/syed-yaseen-a63452376">
-Connect on LinkedIn
-</a>
-&nbsp; ◈ &nbsp;
-<a href="https://github.com/SyedYaseen-13">
-Explore my GitHub
-</a>
-
-<br/><br/>
-
-<sub>ENGINEERED BY LOGIC. DEFINED BY CREATIVITY.</sub>
-
-<br/><br/>
-
-<sub>✦ &nbsp; INFERNO &nbsp; ✦</sub>
-
-</div>
+```text
+01  Artificial Intelligence & Machine Learning
+02  Frontend Development
+03  UI/UX Design & Prototyping
+04  Creative Technology
+05  Building Better Digital Experiences
